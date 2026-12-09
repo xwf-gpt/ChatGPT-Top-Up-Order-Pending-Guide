@@ -1,5 +1,7 @@
 # ChatGPT 充值付款成功但订单一直处理中？Plus / Pro / Codex 排查教程
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 国内用户充值 ChatGPT Plus、Pro 或 Codex 时，有时会遇到这种情况：
 
 **钱已经付了，但订单一直显示“处理中”，ChatGPT 会员也没有变化。**
@@ -131,7 +133,7 @@
 
 先进入：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 查看当前可办理的 ChatGPT Plus、Pro、Codex 相关方案。
 
@@ -217,7 +219,7 @@
 
 查看当前套餐：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -313,6 +315,6 @@ ChatGPT 充值付款成功后，如果订单一直处理中，最重要的是：
 
 国内 ChatGPT Plus、Pro、Codex 自助开通及订单查询：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、处理时间、订单规则和售后说明，请以网站实时页面为准。
